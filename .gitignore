@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual envs
+venv/
+.venv/
+
+backend/venv/
+
+# Colab / notebooks temp
+.ipynb_checkpoints/
+
+# YOLO runs (if you ever copy them)
+runs/
+
+# OS files
+.DS_Store
+
+frontend/node_modules/
+
+backend/models/*.keras
+backend/models/*.h5
+backend/models/*.pt
+backend/models/*.pth
